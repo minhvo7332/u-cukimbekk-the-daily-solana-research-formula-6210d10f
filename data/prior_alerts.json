@@ -1,0 +1,1 @@
+{"alerts":[{"alert_id":"AL-20261207-1800-DIGEST","issued_at":"2026-12-07T18:00:00Z","kind":"digest","score":61}],"comment":"Alerts already raised, used for the 6h suppression window. The last item is the 18:00 UTC digest from the previous day, more than 6h before the 05:55 UTC run, so no suppression is active on this run."}
